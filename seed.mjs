@@ -3,7 +3,7 @@ import {readFileSync,mkdirSync} from 'node:fs'
 import {runInNewContext} from 'node:vm'
 import {database,author,respond} from './local.mjs'
 mkdirSync('.local',{recursive:true})
-const db=database('.local/rehearsal.sqlite')
+const db=database('.local/rehearsal.json')
 async function send(payload){
  const res=await respond(new Request('http://localhost:4173/api',{method:'POST',headers:{'X-Office':'review'},body:JSON.stringify(payload)}),db,author)
  if(!res.ok)throw Error('Local setup failed: '+res.status)

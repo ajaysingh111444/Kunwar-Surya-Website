@@ -15,9 +15,9 @@ node seed.mjs
 npm start
 ```
 
-Open [Home](http://127.0.0.1:4173/), [Writings](http://127.0.0.1:4173/writings?lang=en) and [Publishing Studio](http://127.0.0.1:4173/office.html#studio). Stop with Ctrl+C. After JSX changes use `npm run dev` to rebuild and start. Node can print an experimental SQLite notice.
+Open [Home](http://127.0.0.1:4173/), [Writings](http://127.0.0.1:4173/writings?lang=en) and [Publishing Studio](http://127.0.0.1:4173/office.html#studio). Stop with Ctrl+C. After JSX changes use `npm run dev` to rebuild and start.
 
-The optional seed sets up a simulated local owner and adds The Light in the Window only to an empty local post collection. Omit it to start empty, then open Office and activate the simulated account. The local store is .local/rehearsal.sqlite and persists across restarts. To start again, stop the server and move .local aside. Never put real enquiries or subscriber information here. The demo treats all local visitors as the same owner. Never expose this server, forward its port or use it as a production login. No real account, signing secret, visitor record, hosted database, deployment credential or developer grant is included.
+The optional seed sets up a simulated local owner and adds The Light in the Window only to an empty local post collection. Omit it to start empty, then open Office and activate the simulated account. The local store is .local/rehearsal.json and persists across restarts. To start again, stop the server and move .local aside. Never put real enquiries or subscriber information here. The demo treats all local visitors as the same owner. Never expose this server, forward its port or use it as a production login. No real account, signing secret, visitor record, hosted database, deployment credential or developer grant is included.
 
 ## Code map
 
@@ -31,7 +31,7 @@ The optional seed sets up a simulated local owner and adds The Light in the Wind
 | Hosted/app/api | Permissions, enquiries, publishing, image storage, readership, subscriptions and page copy |
 | Hosted/app/piece | Server-rendered article HTML, dynamic sharing metadata and the 60 translated passages |
 | Hosted/drizzle, Hosted/worker | Original schema and hosted runtime |
-| local.mjs and server.mjs | Loopback-only rehearsal adapter with Node SQLite |
+| local.mjs and server.mjs | Loopback-only rehearsal adapter with a JSON file store (jsondb.mjs) |
 | verify.mjs and Hosted/tests | Repeatable conversion, editorial, access and regression tests |
 
 This is a hybrid React conversion. The interactive reader feed uses React hooks. Existing cinema, Office, sharing and reading scripts still manipulate the DOM. The dedicated article endpoint returns server HTML for link previews. Keep these scripts and backend routes when integrating. Opening files directly or serving only dist/web loses application functionality. Keep data-ks-copy identifiers, locale keys and cinema filenames stable. The same images and fonts are reused across languages.

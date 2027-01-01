@@ -5,7 +5,7 @@ import {author,database,respond} from './local.mjs'
 if(process.env.NODE_ENV==='production')throw Error('Local rehearsal only. Connect a verified identity provider for deployment.')
 const port=Number(process.env.PORT || (process.argv.includes('--port') ? process.argv[process.argv.indexOf('--port')+1] : 4173))
 mkdirSync('.local',{recursive:true})
-const db=database('.local/rehearsal.sqlite')
+const db=database('.local/rehearsal.json')
 createServer(async(req,res)=>{
  try{
   const host=req.headers.host

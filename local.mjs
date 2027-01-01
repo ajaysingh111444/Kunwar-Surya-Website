@@ -1,6 +1,6 @@
 // Isolated local rehearsal only. Hosted authentication remains in Hosted/app/api/route.ts.
-import {DatabaseSync} from 'node:sqlite'
-import {readFileSync,statSync,createReadStream} from 'node:fs'
+import {database} from './jsondb.mjs'
+import {statSync,createReadStream} from 'node:fs'
 import {resolve,sep,extname} from 'node:path'
 import {Readable} from 'node:stream'
 import {handle} from './Hosted/app/api/handler.mjs'
@@ -9,14 +9,7 @@ import catalog from './Hosted/app/piece/catalog.json' with {type:'json'}
 const web=resolve('dist/web')
 const mime={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',mp4:'video/mp4',mp3:'audio/mpeg',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff:'font/woff',ttf:'font/ttf',json:'application/json'}
 export const author={userId:'offline-owner',email:'writer@example.invalid'}
-export function database(file=':memory:'){
- const sql=new DatabaseSync(file)
- if(!sql.prepare("SELECT name FROM sqlite_master WHERE name='items'").get())sql.exec(readFileSync('Hosted/drizzle/0000_funny_adam_destine.sql','utf8'))
- return {close:()=>sql.close(),prepare:s=>({bind:(...args)=>{
-  const q=sql.prepare(s)
-  return {run:()=>({meta:q.run(...args)}),first:()=>q.get(...args),all:()=>({results:q.all(...args)})}
- }})}
-}
+export {database}
 export async function respond(req,db,identity=null){
  const url=new URL(req.url),path=url.pathname
  if(path==='/api'&&req.method==='POST')return handle(req,db,identity,author.email)
