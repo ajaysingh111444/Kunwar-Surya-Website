@@ -1,0 +1,13 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><meta name=referrer content=no-referrer><title>Kunwar Surya</title><link rel=stylesheet href=lit-page.css><link rel=stylesheet href=folio.css></head>
+<body><main class=ks-piece><img src=gold.webp width=48 alt=""><p>Kunwar Surya</p><h1></h1><div class=tools><button hidden></button></div><p role=status></p><a></a></main>
+<script src=common.js></script><script src=folio-data.js></script><script>
+const code=new URLSearchParams(location.search).get('lang'),lang=Object.hasOwn(ksEditions,code)?code:'en'
+document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr'
+const {l}=ksEditions[lang],button=document.querySelector('button'),statusEl=document.querySelector('[role=status]'),back=document.querySelector('a')
+document.querySelector('h1').textContent=l[4];back.textContent=l[1]+' ↗';back.href='/writings'+(lang==='en'?'':'-'+lang)+'?lang='+lang
+const [mode,id,token]=location.hash.slice(1).split('/')
+if(['confirm','unsubscribe'].includes(mode)&&id&&token){
+ button.hidden=false;button.textContent=l[mode==='confirm'?14:15]
+ button.onclick=async()=>{button.disabled=true;try{await api('subscription',{mode,id,token});button.hidden=true;statusEl.textContent=l[16];history.replaceState(null,'',location.pathname+location.search)}catch(e){statusEl.textContent=e.status===410?readerNotices[lang][0]:l[9];button.disabled=false}}
+}else statusEl.textContent=readerNotices[lang][0]
+</script></body></html>

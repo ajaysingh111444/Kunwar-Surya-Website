@@ -1,0 +1,30 @@
+.ks-wa{box-sizing:border-box;width:min(96vw,1020px);max-height:92dvh;background:#fcf6eb;color:#102e34;border:0;padding:clamp(10px,2vw,24px);border-radius:8px;font:17px/1.45 J,Local,sans-serif;overflow:auto}
+.ks-wa::backdrop{background:#03141ccb;backdrop-filter:blur(5px)}
+.ks-wa [hidden]{display:none!important}.wa-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;font:36px C,serif}
+.wa-grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);align-items:center;gap:26px}
+.wa-card canvas{display:block;width:100%;height:auto;box-shadow:0 6px 14px #0002}
+.wa-actions{display:grid;gap:12px;min-width:0}.wa-actions p{margin:0 0 4px}
+.wa-actions :is(button,a){border:1px solid #85694477;border-radius:4px;text-align:center;padding:11px;color:#102e34;cursor:pointer}
+.ks-wa .wa-actions :is(.wa-send,.primary){background:#0b594e;color:white;font:600 19px/1.35 J,Local,sans-serif;padding:16px;white-space:normal;height:auto}
+.wa-actions textarea{font:16px/1.45 J,Local,sans-serif;padding:12px;width:100%;border:1px solid #b2915e70;background:#fffdf8;color:#102e34;resize:vertical;min-width:0}
+.wa-head button{font:28px J,sans-serif;width:42px;height:42px;color:#102e34}
+.ks-share .wa-start{background:#0b594e;color:#fff}
+@media(max-width:660px){.wa-grid{grid-template-columns:minmax(0,1fr);gap:14px}.wa-card canvas{width:100%;max-height:none;margin:auto}.wa-actions textarea{height:98px}.wa-head{font-size:28px}}
+.ks-wa .wa-card{display:block;cursor:pointer;transition:transform .18s ease}
+.ks-wa .wa-card[hidden]{display:none}
+.ks-wa .wa-card:focus-visible{outline:3px solid #a17132;outline-offset:5px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.ks-wa .wa-card:hover{transform:translateY(-3px)}}
+
+.ks-wa .wa-card span,.ks-wa .wa-link{display:block;text-align:center;font:600 18px/1.35 J,Local,sans-serif;padding:14px}
+.ks-wa .wa-card span{background:#f4ce89;color:#102e34}
+.ks-wa .wa-actions textarea{box-sizing:border-box;overflow-wrap:anywhere}
+.ks-wa .wa-card,.ks-wa .wa-link{text-decoration:none}
+.ks-wa .wa-actions p{font-size:16px}
+#read{scroll-margin-top:95px}
+@media(max-width:660px){
+ .ks-wa{max-width:98vw;max-height:96dvh}
+ .ks-wa .wa-head{margin-bottom:8px}
+ .ks-wa .wa-actions{display:contents}
+ .ks-wa .wa-actions :is(.wa-send,.primary){grid-row:1}
+ .ks-wa .wa-grid{gap:12px}
+}

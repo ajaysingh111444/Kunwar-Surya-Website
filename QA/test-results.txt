@@ -1,0 +1,32 @@
+
+> kunwar-surya-react@8.1.0 test
+> npm run build && node verify.mjs && cd Hosted && node tests/office.mjs && node tests/release.mjs && node tests/website.mjs && node tests/writing.mjs && node tests/recovery.mjs && node tests/access.mjs && node tests/mail.mjs && node tests/share.mjs
+
+
+> kunwar-surya-react@8.1.0 build
+> node build.mjs
+
+Built 94 React documents and the interactive writing feed
+PASS 94 React pages, control counts and inline script syntax
+PASS local sample draft, release, homepage and archive API, Midnight without portrait, withdrawal, media ranges and signed-out access
+Role boundaries, deduplication, approvals, stale edits, revocation, 15 editions, counts, published snapshots and withdrawal passed
+PASS read-only owner check before and after activation, no record data returned
+PASS designated activation, permanent user ID binding, signed-out restrictions and request handling
+PASS no-account enquiries, invalid input, retries, request limits and privacy
+PASS published snapshot A → B, exact clock boundary, draft isolation, cancel, withdrawal and readership
+PASS disposable SQLite recovery and user permissions after restore
+PASS 365 daily cinema selections and repeat visits across all six scenes
+Static contract · 15 locales × 6 page families · 94 HTML · 23 scripts
+147 distinct local references · 94 dynamic fragment destinations · 111 external URLs (no network requests)
+WARN Video above 8 MiB, check mobile transfer (1) cinema/3.mp4
+10944 checks · 0 failure groups · 1 warning groups
+PASS standalone pages for 60 ZERO excerpts with server-generated metadata
+PASS email consent, duplicates, privacy, token lifecycle, unsubscribe and owner removal
+PASS photo validation, draft privacy, card metadata, escaped output, both JPEGs, blog and story release scheduling, withdrawal
+PASS all 105 page editors, draft isolation, permissions, conflicts, safe text, QR scripts, publish and restore
+PASS private recovery, owner access, concurrent requests, preservation, Studio, both feeds, article, withdrawal, same-title draft
+PASS signed-out, partial identity, changed ID, cross-site denial, technical role, confidentiality and suspension
+PASS manual handoff, isolated URL, draft only, clipboard and manual fallback
+PASS WhatsApp invitation and intact article URL in 15 languages
+PASS simulated combined photo, invitation and link, unsupported device, failure and cancellation
+PASS sample title, four manuscript lines, invitation, localised Read more and dedicated URL

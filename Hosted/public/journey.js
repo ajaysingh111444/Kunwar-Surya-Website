@@ -1,0 +1,1 @@
+(()=>{const buttons=document.querySelectorAll('.jbuttons button');buttons.forEach(btn=>btn.onclick=()=>buttons.forEach(b=>{b.setAttribute('aria-pressed',String(b===btn));document.getElementById(b.getAttribute('aria-controls')).hidden=b!==btn}))})();

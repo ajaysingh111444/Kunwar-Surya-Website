@@ -1,0 +1,5 @@
+@media(min-width:1101px) and (max-width:1440px){body header nav,body .siteHead nav{font-size:14px;gap:1.2vw}body .siteHead nav a{font-size:14px}body header .row .btn{display:none}}
+@media(min-width:801px) and (max-width:1250px){body header .row{margin-inline-start:auto;margin-inline-end:12px}body header .menu,body .siteHead .menu{display:block;padding:8px}body header nav,body .siteHead nav{display:none;position:absolute;inset:100% 0 auto;background:#061620;flex-direction:column;gap:9px;padding:18px 0 26px}body header nav.open,body .siteHead nav.open{display:flex}}
+body header nav.open{max-height:76svh;overflow:auto}
+#author .profilelink{display:block;margin-top:14px}
+#connect .row{flex-wrap:wrap}

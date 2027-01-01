@@ -1,0 +1,19 @@
+#author{background:radial-gradient(ellipse at 20% 35%,#163d43,#07181f 60%,#051217);color:#faf3df;align-items:flex-start}
+#author .photos img{border-radius:50% 50% 0 0/36% 36% 0 0;outline-color:#dab47599}
+#author .photos{flex-shrink:0}
+#author .seal{mix-blend-mode:normal}
+#author .small,#author i,#author a{color:#ecc98b}
+#author p{color:#d4dfdc;margin:16px 0}
+#author>div+div{width:min(100%,530px);min-width:0}
+#author h2{margin:14px 0;font-size:clamp(40px,5vw,78px)}
+#author blockquote{font-size:clamp(24px,2.1vw,32px)}
+.jbuttons{display:flex;gap:clamp(12px,2vw,28px);border-bottom:1px solid #ffffff30;flex-wrap:wrap}
+#author button{color:#c5d2d1;border:0;border-bottom:2px solid transparent;padding:10px 0;background:none;cursor:pointer;font:inherit}
+#author button:is([aria-pressed=true],:hover){color:#ecc98b;border-color:currentColor}
+#author .entries{margin:16px 0 24px;line-height:1.5;font-size:16px}
+#author .entries div{margin:12px 0}
+#author .entries a{font-size:.92em;text-decoration:underline;text-underline-offset:4px}
+#author .entries time{color:#ecc98b;margin-inline-end:12px}
+#author [hidden]{display:none}
+#author .writing{min-height:215px;padding-bottom:6px}
+@media(max-width:850px){#author{flex-direction:column;align-items:center;gap:44px}#author .photos{width:min(78%,340px)}#author .writing{min-height:0}.jbuttons{font-size:15px}}

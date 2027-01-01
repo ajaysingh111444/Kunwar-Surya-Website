@@ -1,0 +1,2 @@
+const views=document.querySelectorAll('article'),buttons=document.querySelectorAll('main nav button')
+buttons.forEach((b,i)=>b.onclick=()=>buttons.forEach((a,j)=>{a.setAttribute('aria-pressed',String(i===j));views[j].hidden=i!==j}))
