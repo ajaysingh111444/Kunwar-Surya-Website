@@ -76,9 +76,6 @@ export default function BooksItPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contatti"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=it"}>{"Contatti"}</a>
-                <a href={"connect.html?lang=it#letter"}>{"Scrivi una lettera"}</a>
-                <a href={"connect.html?lang=it#professional"}>{"Contatti professionali"}</a>
-                <a href={"connect.html?lang=it#spread"}>{"Condividi"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksItPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

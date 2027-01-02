@@ -75,9 +75,6 @@ export default function UniversePtPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contato"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=pt"}>{"Contato"}</a>
-                <a href={"connect.html?lang=pt#letter"}>{"Escrever uma carta"}</a>
-                <a href={"connect.html?lang=pt#professional"}>{"Contato profissional"}</a>
-                <a href={"connect.html?lang=pt#spread"}>{"Compartilhar"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniversePtPage() {
             <a href={"#map"}>{"Explore os doze capítulos ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"Guia de capítulos"}</small>

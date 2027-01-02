@@ -75,9 +75,6 @@ export default function UniverseJaPage() {
               <button type={"button"} aria-expanded={"false"}>{"お問い合わせ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ja"}>{"お問い合わせ"}</a>
-                <a href={"connect.html?lang=ja#letter"}>{"手紙を書く"}</a>
-                <a href={"connect.html?lang=ja#professional"}>{"仕事のご依頼"}</a>
-                <a href={"connect.html?lang=ja#spread"}>{"共有"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseJaPage() {
             <a href={"#map"}>{"全十二章をたどる ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"各章の案内"}</small>

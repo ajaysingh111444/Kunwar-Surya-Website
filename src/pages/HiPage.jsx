@@ -88,9 +88,6 @@ export default function HiPage() {
               <button type={"button"} aria-expanded={"false"}>{"संपर्क"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=hi"}>{"संपर्क"}</a>
-                <a href={"connect.html?lang=hi#letter"}>{"पत्र लिखें"}</a>
-                <a href={"connect.html?lang=hi#professional"}>{"व्यावसायिक संपर्क"}</a>
-                <a href={"connect.html?lang=hi#spread"}>{"साझा करें"}</a>
               </div>
             </div>
           </nav>
@@ -336,7 +333,7 @@ export default function HiPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"ऊपर जाएँ ↑"}</a>
         </footer>{"\n"}

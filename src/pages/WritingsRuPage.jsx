@@ -76,9 +76,6 @@ export default function WritingsRuPage() {
               <button type={"button"} aria-expanded={"false"}>{"Связь"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ru"}>{"Связь"}</a>
-                <a href={"connect.html?lang=ru#letter"}>{"Написать письмо"}</a>
-                <a href={"connect.html?lang=ru#professional"}>{"Деловые запросы"}</a>
-                <a href={"connect.html?lang=ru#spread"}>{"Поделиться"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsRuPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-ru.html"}>{"Книги ↗"}</a>
           <a href={"universe-ru.html"}>{"Вселенная ZERO ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsRuPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

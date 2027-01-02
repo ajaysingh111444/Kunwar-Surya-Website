@@ -75,9 +75,6 @@ export default function MediaZhPage() {
               <button type={"button"} aria-expanded={"false"}>{"联系"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=zh"}>{"联系"}</a>
-                <a href={"connect.html?lang=zh#letter"}>{"写一封信"}</a>
-                <a href={"connect.html?lang=zh#professional"}>{"工作咨询"}</a>
-                <a href={"connect.html?lang=zh#spread"}>{"分享"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaZhPage() {
                 <p data-ks-copy={"field14"}>{"请核对草稿后通过邮件应用发送。系统不会自动发送附件。"}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"来意"}
-                  <select name={"来意"}>
-                    <option>{"演讲邀请"}</option>
-                    <option>{"媒体采访"}</option>
-                    <option>{"播客"}</option>
-                    <option>{"文学节"}</option>
-                    <option>{"图书咨询"}</option>
-                    <option>{"合作"}</option>
-                    <option>{"读者来信"}</option>
-                    <option>{"申请媒体资料"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"如需作者简介、肖像或其他资料，请注明发布平台和截止日期。每份申请均单独审核。"}</p>
-                <label className={"wide"} id={"topic"}>{"演讲主题"}
-                  <select name={"演讲主题"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"心中的故事"}</option>
-                    <option>{"眼见之外"}</option>
-                    <option>{"持久的改变"}</option>
-                    <option>{"让医疗更有人情味"}</option>
-                    <option>{"建设者的责任"}</option>
-                    <option>{"展望印度 2047"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"姓名"}
-                  <input name={"姓名"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"机构"}
-                  <input name={"机构"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"邮箱"}
-                  <input type={"email"} name={"邮箱"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"日期"}
-                    <input name={"日期"} type={"date"} />
-                  </label>
-                  <label>{"形式"}
-                    <select name={"形式"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"线下"}</option>
-                      <option>{"线上"}</option>
-                      <option>{"线上线下结合"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"地点"}
-                    <input name={"地点"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"留言"}
-                  <textarea rows={"5"} name={"留言"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"预览请求 →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"返回顶部 ↑"}</a>

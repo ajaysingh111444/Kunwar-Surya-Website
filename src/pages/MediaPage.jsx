@@ -75,9 +75,6 @@ export default function MediaPage() {
               <button type={"button"} aria-expanded={"false"}>{"Connect"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=en"}>{"Connect"}</a>
-                <a href={"connect.html?lang=en#letter"}>{"Write a letter"}</a>
-                <a href={"connect.html?lang=en#professional"}>{"Professional enquiries"}</a>
-                <a href={"connect.html?lang=en#spread"}>{"Share"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaPage() {
                 <p data-ks-copy={"field14"}>{"Send from your email app after reviewing your draft. No attachments are sent automatically."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"Enquiry"}
-                  <select name={"Enquiry"}>
-                    <option>{"Speaking engagement"}</option>
-                    <option>{"Media interview"}</option>
-                    <option>{"Podcast"}</option>
-                    <option>{"Literary festival"}</option>
-                    <option>{"Book enquiry"}</option>
-                    <option>{"Collaboration"}</option>
-                    <option>{"Reader letter"}</option>
-                    <option>{"Request press materials"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"For a biography, portrait or other material, tell us where it will appear and when you need it. Each request is reviewed individually."}</p>
-                <label className={"wide"} id={"topic"}>{"Speaking themes"}
-                  <select name={"Speaking themes"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"The stories we carry within"}</option>
-                    <option>{"Beyond the visible world"}</option>
-                    <option>{"Designing change that lasts"}</option>
-                    <option>{"Restoring humanity to healthcare"}</option>
-                    <option>{"The responsibility of building"}</option>
-                    <option>{"Imagining India 2047"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"Name"}
-                  <input name={"Name"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"Organisation"}
-                  <input name={"Organisation"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"Email"}
-                  <input type={"email"} name={"Email"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"Date"}
-                    <input name={"Date"} type={"date"} />
-                  </label>
-                  <label>{"Format"}
-                    <select name={"Format"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"In person"}</option>
-                      <option>{"Online"}</option>
-                      <option>{"Hybrid"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"Location"}
-                    <input name={"Location"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"Message"}
-                  <textarea rows={"5"} name={"Message"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"Review enquiry →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"Back to top ↑"}</a>

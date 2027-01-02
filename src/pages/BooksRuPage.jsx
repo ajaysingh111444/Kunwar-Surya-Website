@@ -76,9 +76,6 @@ export default function BooksRuPage() {
               <button type={"button"} aria-expanded={"false"}>{"Связь"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ru"}>{"Связь"}</a>
-                <a href={"connect.html?lang=ru#letter"}>{"Написать письмо"}</a>
-                <a href={"connect.html?lang=ru#professional"}>{"Деловые запросы"}</a>
-                <a href={"connect.html?lang=ru#spread"}>{"Поделиться"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksRuPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

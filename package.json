@@ -1,5 +1,21 @@
 {
- "name":"kunwar-surya-react","private":true,"version":"8.1.0","type":"module","engines":{"node":">=20.19.0"},
- "scripts":{"build":"node build.mjs","start":"node server.mjs","dev":"node build.mjs && node server.mjs","test":"npm run build && node verify.mjs","test:hosted":"cd Hosted && node tests/office.mjs && node tests/release.mjs && node tests/website.mjs && node tests/writing.mjs && node tests/recovery.mjs && node tests/access.mjs && node tests/mail.mjs && node tests/share.mjs"},
- "dependencies":{"react":"19.2.6","react-dom":"19.2.6"},"devDependencies":{"esbuild":"0.28.0"}
+ "name": "kunwar-surya-react",
+ "private": true,
+ "version": "9.0.0",
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build && vite build --ssr src/routes.jsx --outDir .ssr && node prerender.mjs",
+  "preview": "vite preview"
+ },
+ "dependencies": {
+  "react": "19.2.0",
+  "react-dom": "19.2.0"
+ },
+ "devDependencies": {
+  "vite": "6.4.1"
+ },
+ "engines": {
+  "node": ">=20.19.0"
+ }
 }

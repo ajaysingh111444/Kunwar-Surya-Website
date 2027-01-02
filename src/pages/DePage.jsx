@@ -88,9 +88,6 @@ export default function DePage() {
               <button type={"button"} aria-expanded={"false"}>{"Kontakt"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=de"}>{"Kontakt"}</a>
-                <a href={"connect.html?lang=de#letter"}>{"Brief schreiben"}</a>
-                <a href={"connect.html?lang=de#professional"}>{"Berufliche Anfragen"}</a>
-                <a href={"connect.html?lang=de#spread"}>{"Teilen"}</a>
               </div>
             </div>
           </nav>
@@ -334,7 +331,7 @@ export default function DePage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"Nach oben ↑"}</a>
         </footer>{"\n"}

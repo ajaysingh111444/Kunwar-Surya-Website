@@ -75,9 +75,6 @@ export default function ArchitectEsPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contacto"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=es"}>{"Contacto"}</a>
-                <a href={"connect.html?lang=es#letter"}>{"Escribir una carta"}</a>
-                <a href={"connect.html?lang=es#professional"}>{"Consultas profesionales"}</a>
-                <a href={"connect.html?lang=es#spread"}>{"Compartir"}</a>
               </div>
             </div>
           </nav>
@@ -170,7 +167,7 @@ export default function ArchitectEsPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"architect"} />
+        
         <footer>
           <a href={"books-es.html"}>{"Libros ↗"}</a>
           <a href={"universe-es.html"}>{"El universo de ZERO ↗"}</a>

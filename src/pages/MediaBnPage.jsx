@@ -75,9 +75,6 @@ export default function MediaBnPage() {
               <button type={"button"} aria-expanded={"false"}>{"যোগাযোগ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=bn"}>{"যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#letter"}>{"চিঠি লিখুন"}</a>
-                <a href={"connect.html?lang=bn#professional"}>{"পেশাগত যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#spread"}>{"শেয়ার করুন"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaBnPage() {
                 <p data-ks-copy={"field14"}>{"খসড়া দেখে নিজের ইমেল থেকে পাঠান। কোনও ফাইল স্বয়ংক্রিয়ভাবে সংযুক্ত হয় না।"}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"বিষয়"}
-                  <select name={"বিষয়"}>
-                    <option>{"বক্তৃতা"}</option>
-                    <option>{"সাক্ষাৎকার"}</option>
-                    <option>{"পডকাস্ট"}</option>
-                    <option>{"সাহিত্য উৎসব"}</option>
-                    <option>{"বই সম্পর্কে প্রশ্ন"}</option>
-                    <option>{"সহযোগিতা"}</option>
-                    <option>{"পাঠকের চিঠি"}</option>
-                    <option>{"প্রেস সামগ্রীর অনুরোধ"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"জীবনী, ছবি বা অন্য উপকরণের জন্য প্রকাশের স্থান ও সময়সীমা জানান। প্রতিটি অনুরোধ আলাদাভাবে পর্যালোচনা করা হয়।"}</p>
-                <label className={"wide"} id={"topic"}>{"বক্তৃতার বিষয়"}
-                  <select name={"বক্তৃতার বিষয়"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"আমাদের ভেতরের গল্প"}</option>
-                    <option>{"চোখের আড়ালে"}</option>
-                    <option>{"স্থায়ী পরিবর্তন"}</option>
-                    <option>{"চিকিৎসায় মানবিকতা"}</option>
-                    <option>{"গড়ার দায়িত্ব"}</option>
-                    <option>{"২০৪৭ সালের ভারত"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"নাম"}
-                  <input name={"নাম"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"প্রতিষ্ঠান"}
-                  <input name={"প্রতিষ্ঠান"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"ইমেল"}
-                  <input type={"email"} name={"ইমেল"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"তারিখ"}
-                    <input name={"তারিখ"} type={"date"} />
-                  </label>
-                  <label>{"ধরন"}
-                    <select name={"ধরন"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"সশরীরে"}</option>
-                      <option>{"অনলাইন"}</option>
-                      <option>{"উভয়"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"স্থান"}
-                    <input name={"স্থান"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"বার্তা"}
-                  <textarea rows={"5"} name={"বার্তা"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"অনুরোধ দেখুন →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"উপরে যান ↑"}</a>

@@ -76,9 +76,6 @@ export default function BooksFrPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contact"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=fr"}>{"Contact"}</a>
-                <a href={"connect.html?lang=fr#letter"}>{"Écrire une lettre"}</a>
-                <a href={"connect.html?lang=fr#professional"}>{"Demandes professionnelles"}</a>
-                <a href={"connect.html?lang=fr#spread"}>{"Partager"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksFrPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

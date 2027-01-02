@@ -75,9 +75,6 @@ export default function ArchitectHiPage() {
               <button type={"button"} aria-expanded={"false"}>{"संपर्क"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=hi"}>{"संपर्क"}</a>
-                <a href={"connect.html?lang=hi#letter"}>{"पत्र लिखें"}</a>
-                <a href={"connect.html?lang=hi#professional"}>{"व्यावसायिक संपर्क"}</a>
-                <a href={"connect.html?lang=hi#spread"}>{"साझा करें"}</a>
               </div>
             </div>
           </nav>
@@ -170,7 +167,7 @@ export default function ArchitectHiPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"architect"} />
+        
         <footer>
           <a href={"books-hi.html"}>{"पुस्तकें ↗"}</a>
           <a href={"universe-hi.html"}>{"ZERO का संसार ↗"}</a>

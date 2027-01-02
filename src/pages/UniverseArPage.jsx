@@ -75,9 +75,6 @@ export default function UniverseArPage() {
               <button type={"button"} aria-expanded={"false"}>{"تواصل"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ar"}>{"تواصل"}</a>
-                <a href={"connect.html?lang=ar#letter"}>{"اكتب رسالة"}</a>
-                <a href={"connect.html?lang=ar#professional"}>{"استفسارات مهنية"}</a>
-                <a href={"connect.html?lang=ar#spread"}>{"مشاركة"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseArPage() {
             <a href={"#map"}>{"استكشف الفصول الاثني عشر ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"دليل الفصول"}</small>

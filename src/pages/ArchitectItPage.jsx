@@ -75,9 +75,6 @@ export default function ArchitectItPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contatti"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=it"}>{"Contatti"}</a>
-                <a href={"connect.html?lang=it#letter"}>{"Scrivi una lettera"}</a>
-                <a href={"connect.html?lang=it#professional"}>{"Contatti professionali"}</a>
-                <a href={"connect.html?lang=it#spread"}>{"Condividi"}</a>
               </div>
             </div>
           </nav>
@@ -170,7 +167,7 @@ export default function ArchitectItPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"architect"} />
+        
         <footer>
           <a href={"books-it.html"}>{"Libri ↗"}</a>
           <a href={"universe-it.html"}>{"L’universo di ZERO ↗"}</a>

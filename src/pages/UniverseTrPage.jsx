@@ -75,9 +75,6 @@ export default function UniverseTrPage() {
               <button type={"button"} aria-expanded={"false"}>{"İletişim"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=tr"}>{"İletişim"}</a>
-                <a href={"connect.html?lang=tr#letter"}>{"Mektup yaz"}</a>
-                <a href={"connect.html?lang=tr#professional"}>{"Profesyonel iletişim"}</a>
-                <a href={"connect.html?lang=tr#spread"}>{"Paylaş"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseTrPage() {
             <a href={"#map"}>{"On iki bölümü keşfet ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"Bölüm rehberi"}</small>

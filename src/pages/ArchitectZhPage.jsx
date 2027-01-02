@@ -75,9 +75,6 @@ export default function ArchitectZhPage() {
               <button type={"button"} aria-expanded={"false"}>{"联系"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=zh"}>{"联系"}</a>
-                <a href={"connect.html?lang=zh#letter"}>{"写一封信"}</a>
-                <a href={"connect.html?lang=zh#professional"}>{"工作咨询"}</a>
-                <a href={"connect.html?lang=zh#spread"}>{"分享"}</a>
               </div>
             </div>
           </nav>
@@ -170,7 +167,7 @@ export default function ArchitectZhPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"architect"} />
+        
         <footer>
           <a href={"books-zh.html"}>{"图书 ↗"}</a>
           <a href={"universe-zh.html"}>{"ZERO 的世界 ↗"}</a>

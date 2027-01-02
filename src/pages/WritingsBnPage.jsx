@@ -76,9 +76,6 @@ export default function WritingsBnPage() {
               <button type={"button"} aria-expanded={"false"}>{"যোগাযোগ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=bn"}>{"যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#letter"}>{"চিঠি লিখুন"}</a>
-                <a href={"connect.html?lang=bn#professional"}>{"পেশাগত যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#spread"}>{"শেয়ার করুন"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsBnPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-bn.html"}>{"বই ↗"}</a>
           <a href={"universe-bn.html"}>{"ZERO-র জগৎ ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsBnPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

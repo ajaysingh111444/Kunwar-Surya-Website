@@ -76,9 +76,6 @@ export default function WritingsTrPage() {
               <button type={"button"} aria-expanded={"false"}>{"İletişim"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=tr"}>{"İletişim"}</a>
-                <a href={"connect.html?lang=tr#letter"}>{"Mektup yaz"}</a>
-                <a href={"connect.html?lang=tr#professional"}>{"Profesyonel iletişim"}</a>
-                <a href={"connect.html?lang=tr#spread"}>{"Paylaş"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsTrPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-tr.html"}>{"Kitaplar ↗"}</a>
           <a href={"universe-tr.html"}>{"ZERO Evreni ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsTrPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

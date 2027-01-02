@@ -76,9 +76,6 @@ export default function BooksKoPage() {
               <button type={"button"} aria-expanded={"false"}>{"소통"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ko"}>{"소통"}</a>
-                <a href={"connect.html?lang=ko#letter"}>{"편지 쓰기"}</a>
-                <a href={"connect.html?lang=ko#professional"}>{"업무 문의"}</a>
-                <a href={"connect.html?lang=ko#spread"}>{"공유"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksKoPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

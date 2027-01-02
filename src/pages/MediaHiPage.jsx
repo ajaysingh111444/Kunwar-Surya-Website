@@ -75,9 +75,6 @@ export default function MediaHiPage() {
               <button type={"button"} aria-expanded={"false"}>{"संपर्क"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=hi"}>{"संपर्क"}</a>
-                <a href={"connect.html?lang=hi#letter"}>{"पत्र लिखें"}</a>
-                <a href={"connect.html?lang=hi#professional"}>{"व्यावसायिक संपर्क"}</a>
-                <a href={"connect.html?lang=hi#spread"}>{"साझा करें"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaHiPage() {
                 <p data-ks-copy={"field14"}>{"मसौदा जाँचकर अपने ईमेल से भेजें। कोई फ़ाइल अपने आप नहीं भेजी जाती।"}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"विषय"}
-                  <select name={"विषय"}>
-                    <option>{"व्याख्यान"}</option>
-                    <option>{"मीडिया साक्षात्कार"}</option>
-                    <option>{"पॉडकास्ट"}</option>
-                    <option>{"साहित्य उत्सव"}</option>
-                    <option>{"पुस्तक संबंधी प्रश्न"}</option>
-                    <option>{"सहयोग"}</option>
-                    <option>{"पाठक का पत्र"}</option>
-                    <option>{"प्रेस सामग्री माँगें"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"परिचय, तस्वीर या अन्य सामग्री के लिए बताएं कि इसका उपयोग कहाँ होगा और आपको यह कब तक चाहिए। हर अनुरोध की अलग से समीक्षा होती है।"}</p>
-                <label className={"wide"} id={"topic"}>{"व्याख्यान के विषय"}
-                  <select name={"व्याख्यान के विषय"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"हमारे भीतर की कहानियाँ"}</option>
-                    <option>{"दिखाई देने वाली दुनिया से परे"}</option>
-                    <option>{"स्थायी बदलाव"}</option>
-                    <option>{"इलाज में मानवीय संवेदना"}</option>
-                    <option>{"निर्माण की ज़िम्मेदारी"}</option>
-                    <option>{"2047 का भारत"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"नाम"}
-                  <input name={"नाम"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"संस्था"}
-                  <input name={"संस्था"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"ईमेल"}
-                  <input type={"email"} name={"ईमेल"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"तारीख़"}
-                    <input name={"तारीख़"} type={"date"} />
-                  </label>
-                  <label>{"प्रारूप"}
-                    <select name={"प्रारूप"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"प्रत्यक्ष"}</option>
-                      <option>{"ऑनलाइन"}</option>
-                      <option>{"मिश्रित"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"स्थान"}
-                    <input name={"स्थान"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"संदेश"}
-                  <textarea rows={"5"} name={"संदेश"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"अनुरोध की समीक्षा करें →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"ऊपर जाएँ ↑"}</a>

@@ -75,9 +75,6 @@ export default function MediaTrPage() {
               <button type={"button"} aria-expanded={"false"}>{"İletişim"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=tr"}>{"İletişim"}</a>
-                <a href={"connect.html?lang=tr#letter"}>{"Mektup yaz"}</a>
-                <a href={"connect.html?lang=tr#professional"}>{"Profesyonel iletişim"}</a>
-                <a href={"connect.html?lang=tr#spread"}>{"Paylaş"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaTrPage() {
                 <p data-ks-copy={"field14"}>{"Taslağı inceleyip e-posta uygulamanızdan gönderin. Otomatik dosya eklenmez."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"Konu"}
-                  <select name={"Konu"}>
-                    <option>{"Konuşma"}</option>
-                    <option>{"Röportaj"}</option>
-                    <option>{"Podcast"}</option>
-                    <option>{"Edebiyat festivali"}</option>
-                    <option>{"Kitap sorusu"}</option>
-                    <option>{"İş birliği"}</option>
-                    <option>{"Okur mektubu"}</option>
-                    <option>{"Basın materyali iste"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"Biyografi, portre veya diğer materyaller için yayın yerini ve son tarihi belirtin. Her talep ayrı değerlendirilir."}</p>
-                <label className={"wide"} id={"topic"}>{"Konuşma başlıkları"}
-                  <select name={"Konuşma başlıkları"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"İçimizdeki hikâyeler"}</option>
-                    <option>{"Görünenin ötesi"}</option>
-                    <option>{"Kalıcı değişim"}</option>
-                    <option>{"Sağlıkta insanlık"}</option>
-                    <option>{"İnşa etmenin sorumluluğu"}</option>
-                    <option>{"2047’de Hindistan"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"Ad"}
-                  <input name={"Ad"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"Kurum"}
-                  <input name={"Kurum"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"E-posta"}
-                  <input type={"email"} name={"E-posta"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"Tarih"}
-                    <input name={"Tarih"} type={"date"} />
-                  </label>
-                  <label>{"Biçim"}
-                    <select name={"Biçim"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"Yüz yüze"}</option>
-                      <option>{"Çevrim içi"}</option>
-                      <option>{"Karma"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"Yer"}
-                    <input name={"Yer"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"Mesaj"}
-                  <textarea rows={"5"} name={"Mesaj"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"Talebi incele →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"Başa dön ↑"}</a>

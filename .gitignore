@@ -1,7 +1,3 @@
-node_modules/
-dist/
-.local/
-candidate/
-.env*
-*.sqlite*
-.wrangler/
+node_modules
+dist
+.ssr

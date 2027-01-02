@@ -88,9 +88,6 @@ export default function KoPage() {
               <button type={"button"} aria-expanded={"false"}>{"소통"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ko"}>{"소통"}</a>
-                <a href={"connect.html?lang=ko#letter"}>{"편지 쓰기"}</a>
-                <a href={"connect.html?lang=ko#professional"}>{"업무 문의"}</a>
-                <a href={"connect.html?lang=ko#spread"}>{"공유"}</a>
               </div>
             </div>
           </nav>
@@ -334,7 +331,7 @@ export default function KoPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"맨 위로 ↑"}</a>
         </footer>{"\n"}

@@ -55,9 +55,6 @@ import MediaRuPage from './pages/MediaRuPage.jsx'
 import MediaTrPage from './pages/MediaTrPage.jsx'
 import MediaZhPage from './pages/MediaZhPage.jsx'
 import MediaPage from './pages/MediaPage.jsx'
-import NewsletterPage from './pages/NewsletterPage.jsx'
-import OfficePage from './pages/OfficePage.jsx'
-import OwnerReviewPage from './pages/OwnerReviewPage.jsx'
 import PtPage from './pages/PtPage.jsx'
 import RuPage from './pages/RuPage.jsx'
 import TrPage from './pages/TrPage.jsx'
@@ -150,9 +147,6 @@ export const routes = {
   'media-tr.html': MediaTrPage,
   'media-zh.html': MediaZhPage,
   'media.html': MediaPage,
-  'newsletter.html': NewsletterPage,
-  'office.html': OfficePage,
-  'owner-review.html': OwnerReviewPage,
   'pt.html': PtPage,
   'ru.html': RuPage,
   'tr.html': TrPage,

@@ -75,9 +75,6 @@ export default function MediaJaPage() {
               <button type={"button"} aria-expanded={"false"}>{"お問い合わせ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ja"}>{"お問い合わせ"}</a>
-                <a href={"connect.html?lang=ja#letter"}>{"手紙を書く"}</a>
-                <a href={"connect.html?lang=ja#professional"}>{"仕事のご依頼"}</a>
-                <a href={"connect.html?lang=ja#spread"}>{"共有"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaJaPage() {
                 <p data-ks-copy={"field14"}>{"下書きを確認し、メールアプリから送信してください。ファイルは自動添付されません。"}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"ご用件"}
-                  <select name={"ご用件"}>
-                    <option>{"講演"}</option>
-                    <option>{"取材"}</option>
-                    <option>{"ポッドキャスト"}</option>
-                    <option>{"文学祭"}</option>
-                    <option>{"書籍について"}</option>
-                    <option>{"共同企画"}</option>
-                    <option>{"読者のお便り"}</option>
-                    <option>{"資料を申請する"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"略歴や写真などをご希望の方は、掲載先と必要な期日をお知らせください。個別に確認いたします。"}</p>
-                <label className={"wide"} id={"topic"}>{"講演テーマ"}
-                  <select name={"講演テーマ"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"心に宿る物語"}</option>
-                    <option>{"目に見える世界の先に"}</option>
-                    <option>{"持続する変化"}</option>
-                    <option>{"医療に人の温かさを"}</option>
-                    <option>{"築く責任"}</option>
-                    <option>{"2047年のインド"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"氏名"}
-                  <input name={"氏名"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"所属"}
-                  <input name={"所属"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"メールアドレス"}
-                  <input type={"email"} name={"メールアドレス"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"日付"}
-                    <input name={"日付"} type={"date"} />
-                  </label>
-                  <label>{"形式"}
-                    <select name={"形式"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"対面"}</option>
-                      <option>{"オンライン"}</option>
-                      <option>{"併用"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"場所"}
-                    <input name={"場所"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"メッセージ"}
-                  <textarea rows={"5"} name={"メッセージ"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"内容を確認 →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"先頭へ ↑"}</a>

@@ -75,9 +75,6 @@ export default function UniverseFrPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contact"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=fr"}>{"Contact"}</a>
-                <a href={"connect.html?lang=fr#letter"}>{"Écrire une lettre"}</a>
-                <a href={"connect.html?lang=fr#professional"}>{"Demandes professionnelles"}</a>
-                <a href={"connect.html?lang=fr#spread"}>{"Partager"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseFrPage() {
             <a href={"#map"}>{"Explorer les douze chapitres ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"Guide des chapitres"}</small>

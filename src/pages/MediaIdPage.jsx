@@ -75,9 +75,6 @@ export default function MediaIdPage() {
               <button type={"button"} aria-expanded={"false"}>{"Kontak"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=id"}>{"Kontak"}</a>
-                <a href={"connect.html?lang=id#letter"}>{"Tulis surat"}</a>
-                <a href={"connect.html?lang=id#professional"}>{"Urusan profesional"}</a>
-                <a href={"connect.html?lang=id#spread"}>{"Bagikan"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaIdPage() {
                 <p data-ks-copy={"field14"}>{"Periksa draf lalu kirim melalui aplikasi email Anda. Tidak ada berkas yang dilampirkan otomatis."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"Keperluan"}
-                  <select name={"Keperluan"}>
-                    <option>{"Undangan berbicara"}</option>
-                    <option>{"Wawancara"}</option>
-                    <option>{"Siniar"}</option>
-                    <option>{"Festival sastra"}</option>
-                    <option>{"Pertanyaan buku"}</option>
-                    <option>{"Kolaborasi"}</option>
-                    <option>{"Surat pembaca"}</option>
-                    <option>{"Minta materi pers"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"Untuk biografi, foto atau materi lain, sebutkan media publikasi dan tenggatnya. Setiap permintaan ditinjau secara terpisah."}</p>
-                <label className={"wide"} id={"topic"}>{"Topik acara"}
-                  <select name={"Topik acara"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"Kisah dalam diri kita"}</option>
-                    <option>{"Di balik yang terlihat"}</option>
-                    <option>{"Perubahan yang bertahan"}</option>
-                    <option>{"Sisi manusiawi layanan kesehatan"}</option>
-                    <option>{"Tanggung jawab membangun"}</option>
-                    <option>{"India pada 2047"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"Nama"}
-                  <input name={"Nama"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"Organisasi"}
-                  <input name={"Organisasi"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"Email"}
-                  <input type={"email"} name={"Email"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"Tanggal"}
-                    <input name={"Tanggal"} type={"date"} />
-                  </label>
-                  <label>{"Format"}
-                    <select name={"Format"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"Tatap muka"}</option>
-                      <option>{"Daring"}</option>
-                      <option>{"Gabungan"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"Lokasi"}
-                    <input name={"Lokasi"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"Pesan"}
-                  <textarea rows={"5"} name={"Pesan"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"Tinjau pesan →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"Ke atas ↑"}</a>

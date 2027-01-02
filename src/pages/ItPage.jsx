@@ -88,9 +88,6 @@ export default function ItPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contatti"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=it"}>{"Contatti"}</a>
-                <a href={"connect.html?lang=it#letter"}>{"Scrivi una lettera"}</a>
-                <a href={"connect.html?lang=it#professional"}>{"Contatti professionali"}</a>
-                <a href={"connect.html?lang=it#spread"}>{"Condividi"}</a>
               </div>
             </div>
           </nav>
@@ -334,7 +331,7 @@ export default function ItPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"Torna su ↑"}</a>
         </footer>{"\n"}

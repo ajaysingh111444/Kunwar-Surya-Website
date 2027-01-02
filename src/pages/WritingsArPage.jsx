@@ -76,9 +76,6 @@ export default function WritingsArPage() {
               <button type={"button"} aria-expanded={"false"}>{"تواصل"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ar"}>{"تواصل"}</a>
-                <a href={"connect.html?lang=ar#letter"}>{"اكتب رسالة"}</a>
-                <a href={"connect.html?lang=ar#professional"}>{"استفسارات مهنية"}</a>
-                <a href={"connect.html?lang=ar#spread"}>{"مشاركة"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsArPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-ar.html"}>{"الكتب ↗"}</a>
           <a href={"universe-ar.html"}>{"عالم ZERO ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsArPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

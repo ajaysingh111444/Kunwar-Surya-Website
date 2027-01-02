@@ -75,9 +75,6 @@ export default function UniverseIdPage() {
               <button type={"button"} aria-expanded={"false"}>{"Kontak"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=id"}>{"Kontak"}</a>
-                <a href={"connect.html?lang=id#letter"}>{"Tulis surat"}</a>
-                <a href={"connect.html?lang=id#professional"}>{"Urusan profesional"}</a>
-                <a href={"connect.html?lang=id#spread"}>{"Bagikan"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseIdPage() {
             <a href={"#map"}>{"Jelajahi dua belas bab ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"Panduan bab"}</small>

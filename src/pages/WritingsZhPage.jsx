@@ -76,9 +76,6 @@ export default function WritingsZhPage() {
               <button type={"button"} aria-expanded={"false"}>{"联系"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=zh"}>{"联系"}</a>
-                <a href={"connect.html?lang=zh#letter"}>{"写一封信"}</a>
-                <a href={"connect.html?lang=zh#professional"}>{"工作咨询"}</a>
-                <a href={"connect.html?lang=zh#spread"}>{"分享"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsZhPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-zh.html"}>{"图书 ↗"}</a>
           <a href={"universe-zh.html"}>{"ZERO 的世界 ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsZhPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

@@ -76,9 +76,6 @@ export default function WritingsEsPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contacto"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=es"}>{"Contacto"}</a>
-                <a href={"connect.html?lang=es#letter"}>{"Escribir una carta"}</a>
-                <a href={"connect.html?lang=es#professional"}>{"Consultas profesionales"}</a>
-                <a href={"connect.html?lang=es#spread"}>{"Compartir"}</a>
               </div>
             </div>
           </nav>
@@ -237,7 +234,7 @@ export default function WritingsEsPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-es.html"}>{"Libros ↗"}</a>
           <a href={"universe-es.html"}>{"El universo de ZERO ↗"}</a>
@@ -246,7 +243,6 @@ export default function WritingsEsPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

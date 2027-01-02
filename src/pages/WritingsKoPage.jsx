@@ -76,9 +76,6 @@ export default function WritingsKoPage() {
               <button type={"button"} aria-expanded={"false"}>{"소통"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ko"}>{"소통"}</a>
-                <a href={"connect.html?lang=ko#letter"}>{"편지 쓰기"}</a>
-                <a href={"connect.html?lang=ko#professional"}>{"업무 문의"}</a>
-                <a href={"connect.html?lang=ko#spread"}>{"공유"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsKoPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-ko.html"}>{"도서 ↗"}</a>
           <a href={"universe-ko.html"}>{"ZERO의 세계 ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsKoPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

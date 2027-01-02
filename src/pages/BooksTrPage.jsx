@@ -76,9 +76,6 @@ export default function BooksTrPage() {
               <button type={"button"} aria-expanded={"false"}>{"İletişim"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=tr"}>{"İletişim"}</a>
-                <a href={"connect.html?lang=tr#letter"}>{"Mektup yaz"}</a>
-                <a href={"connect.html?lang=tr#professional"}>{"Profesyonel iletişim"}</a>
-                <a href={"connect.html?lang=tr#spread"}>{"Paylaş"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksTrPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

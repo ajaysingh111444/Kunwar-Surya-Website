@@ -75,9 +75,6 @@ export default function UniverseBnPage() {
               <button type={"button"} aria-expanded={"false"}>{"যোগাযোগ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=bn"}>{"যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#letter"}>{"চিঠি লিখুন"}</a>
-                <a href={"connect.html?lang=bn#professional"}>{"পেশাগত যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#spread"}>{"শেয়ার করুন"}</a>
               </div>
             </div>
           </nav>
@@ -158,7 +155,7 @@ export default function UniverseBnPage() {
             <a href={"#map"}>{"বারোটি অধ্যায় দেখুন ↓"}</a>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"universe"} />
+        
         <section id={"map"} className={"map"}>
           <div>
             <small>{"অধ্যায় পরিচিতি"}</small>

@@ -75,9 +75,6 @@ export default function ArchitectBnPage() {
               <button type={"button"} aria-expanded={"false"}>{"যোগাযোগ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=bn"}>{"যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#letter"}>{"চিঠি লিখুন"}</a>
-                <a href={"connect.html?lang=bn#professional"}>{"পেশাগত যোগাযোগ"}</a>
-                <a href={"connect.html?lang=bn#spread"}>{"শেয়ার করুন"}</a>
               </div>
             </div>
           </nav>
@@ -170,7 +167,7 @@ export default function ArchitectBnPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"architect"} />
+        
         <footer>
           <a href={"books-bn.html"}>{"বই ↗"}</a>
           <a href={"universe-bn.html"}>{"ZERO-র জগৎ ↗"}</a>

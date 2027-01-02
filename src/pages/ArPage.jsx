@@ -88,9 +88,6 @@ export default function ArPage() {
               <button type={"button"} aria-expanded={"false"}>{"تواصل"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ar"}>{"تواصل"}</a>
-                <a href={"connect.html?lang=ar#letter"}>{"اكتب رسالة"}</a>
-                <a href={"connect.html?lang=ar#professional"}>{"استفسارات مهنية"}</a>
-                <a href={"connect.html?lang=ar#spread"}>{"مشاركة"}</a>
               </div>
             </div>
           </nav>
@@ -334,7 +331,7 @@ export default function ArPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"إلى الأعلى ↑"}</a>
         </footer>{"\n"}

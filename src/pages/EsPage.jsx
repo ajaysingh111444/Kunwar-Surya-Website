@@ -88,9 +88,6 @@ export default function EsPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contacto"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=es"}>{"Contacto"}</a>
-                <a href={"connect.html?lang=es#letter"}>{"Escribir una carta"}</a>
-                <a href={"connect.html?lang=es#professional"}>{"Consultas profesionales"}</a>
-                <a href={"connect.html?lang=es#spread"}>{"Compartir"}</a>
               </div>
             </div>
           </nav>
@@ -338,7 +335,7 @@ export default function EsPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"Volver arriba ↑"}</a>
         </footer>{"\n"}

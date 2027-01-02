@@ -1,104 +1,97 @@
-// Server-rendered React document. Inline scripts and styles are trusted, fixed source literals.
 export default function ConnectPage() {
   return (
-    <html lang={"en"}>
+    <html lang="en">
       <head>
         <meta charSet={"utf-8"} />
-        <meta name={"viewport"} content={"width=device-width, initial-scale=1"} />
-        <title>{"Connect | Kunwar Surya"}</title>
+        <meta name={"viewport"} content={"width=device-width,initial-scale=1"} />
+        <title>Connect | Kunwar Surya</title>
         
-        <meta name={"description"} content={"Some conversations begin with a question. Others begin with a sentence that stayed with you."} />
-        <link rel={"canonical"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=en"} />
-        <link rel={"alternate"} hrefLang={"en"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=en"} />
-        <link rel={"alternate"} hrefLang={"es"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=es"} />
-        <link rel={"alternate"} hrefLang={"hi"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=hi"} />
-        <link rel={"alternate"} hrefLang={"fr"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=fr"} />
-        <link rel={"alternate"} hrefLang={"de"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=de"} />
-        <link rel={"alternate"} hrefLang={"pt"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=pt"} />
-        <link rel={"alternate"} hrefLang={"it"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=it"} />
-        <link rel={"alternate"} hrefLang={"ar"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=ar"} />
-        <link rel={"alternate"} hrefLang={"zh"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=zh"} />
-        <link rel={"alternate"} hrefLang={"ja"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=ja"} />
-        <link rel={"alternate"} hrefLang={"ko"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=ko"} />
-        <link rel={"alternate"} hrefLang={"ru"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=ru"} />
-        <link rel={"alternate"} hrefLang={"tr"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=tr"} />
-        <link rel={"alternate"} hrefLang={"bn"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=bn"} />
-        <link rel={"alternate"} hrefLang={"id"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=id"} />
-        <link rel={"alternate"} hrefLang={"x-default"} href={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=en"} />
-        <meta property={"og:title"} content={"Connect | Kunwar Surya"} />
-        <meta property={"og:description"} content={"Some conversations begin with a question. Others begin with a sentence that stayed with you."} />
-        <meta property={"og:image"} content={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/desk.png"} />
-        <meta property={"og:url"} content={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/connect.html?lang=en"} />
+        <meta name="description" content="Connect with Kunwar Surya by email, Instagram or Facebook." />
+        <meta property={"og:title"} content={"Books · Literary Works | Kunwar Surya"} />
+        <meta property={"og:description"} content={"ZERO tells the life stories of hidden heroes. The people whose lives they changed remember them, even as the heroes themselves choose to remain anonymous."} />
+        <meta property={"og:image"} content={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/sky.webp"} />
+        <meta property={"og:url"} content={"https://kunwar-surya-zero.joviallorikeet2.chatgpt.site/books.html"} />
         <meta property={"og:type"} content={"website"} />
         
         <link rel={"icon"} href={"silver.webp"} />
-        <link rel={"stylesheet"} href={"style.css?v=84"} />
+        <link rel={"stylesheet"} href={"books.css"} />
+        <script dangerouslySetInnerHTML={{__html: "\nconst routes={\"en\": \"books.html\", \"es\": \"books-es.html\", \"fr\": \"books-fr.html\", \"de\": \"books-de.html\", \"it\": \"books-it.html\", \"pt\": \"books-pt.html\", \"hi\": \"books-hi.html\", \"bn\": \"books-bn.html\", \"ar\": \"books-ar.html\", \"zh\": \"books-zh.html\", \"ja\": \"books-ja.html\", \"ko\": \"books-ko.html\", \"ru\": \"books-ru.html\", \"tr\": \"books-tr.html\", \"id\": \"books-id.html\"};\nfunction changeLanguage(l){try{localStorage.setItem('ks-language',l)}catch{}if(l!==document.documentElement.lang)location.replace(routes[l]+(l==='en'?'?lang=en':'')+location.hash)}\nif(document.documentElement.lang==='en'&&new URLSearchParams(location.search).get('lang')!=='en'){let pref;try{pref=localStorage.getItem('ks-language')}catch{}const best=[pref,...navigator.languages.map(l=>l.split('-')[0])].find(l=>Object.hasOwn(routes,l));if(best&&best!=='en')location.replace(routes[best]+location.hash)}\n"}} />{"\n"}
+        <link rel={"stylesheet"} href={"layout.css"} />
+        <link rel={"stylesheet"} href={"studio.css"} />
+        
       </head>
-      <body>{"\n"}
-        <svg style={{"display": "none"}} xmlns={"http://www.w3.org/2000/svg"}>{"\n"}
-          <symbol id={"mail"} viewBox={"0 0 24 24"}>
-            <rect x={"2"} y={"4"} width={"20"} height={"16"} rx={"2"} />
-            <path d={"m3 6 9 7 9-7"} />
-          </symbol>{"\n"}
-          <symbol id={"share"} viewBox={"0 0 24 24"}>
-            <circle cx={"6"} cy={"12"} r={"3"} />
-            <circle cx={"18"} cy={"5"} r={"3"} />
-            <circle cx={"18"} cy={"19"} r={"3"} />
-            <path d={"m8.5 10.5 7-4m-7 7 7 4"} />
-          </symbol>{"\n"}
-          <symbol id={"world"} viewBox={"0 0 24 24"}>
-            <circle cx={"12"} cy={"12"} r={"10"} />
-            <ellipse cx={"12"} cy={"12"} rx={"4.4"} ry={"10"} />
-            <path d={"M2 12h20"} />
-          </symbol>{"\n"}
-          <symbol id={"down"} viewBox={"0 0 24 24"}>
-            <path d={"m6 9 6 6 6-6"} />
-          </symbol>{"\n"}
-          <symbol id={"expand"} viewBox={"0 0 24 24"}>
-            <path d={"M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"} />
-          </symbol>{"\n"}
-          <symbol id={"pen"} viewBox={"0 0 24 24"}>
-            <path d={"M2 22 5 9l10-4 4 4-4 10-13 3Zm0 0 8-8m4-10 2-2 6 6-2 2z"} />
-            <circle cx={"11.4"} cy={"12.6"} r={"2"} />
-          </symbol>{"\n"}
-          <symbol id={"hamb"} viewBox={"0 0 24 24"}>
-            <path d={"M2 5h20M2 12h20M2 19h20"} />
-          </symbol>{"\n"}
-          <symbol id={"book"} viewBox={"0 0 24 24"}>
-            <path d={"M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"} />
-          </symbol>{"\n"}
-          <symbol id={"mic"} viewBox={"0 0 24 24"}>
-            <rect x={"8"} y={"2"} width={"8"} height={"13"} rx={"4"} />
-            <path d={"M4 10v1a8 8 0 0 0 16 0v-1m-8 9v3m-4 0h8"} />
-          </symbol>{"\n"}
-          <symbol id={"case"} viewBox={"0 0 24 24"}>
-            <rect x={"2"} y={"6"} width={"20"} height={"15"} rx={"2"} />
-            <path d={"M8 6V3h8v3M2 11q10 5 20 0m-10 2v2"} />
-          </symbol>{"\n"}
-          <symbol id={"heart"} viewBox={"0 0 24 24"}>
-            <path d={"M12 21 4 13C-3 5 7-1 12 7 17-1 27 5 20 13z"} />
-          </symbol>{"\n"}
-        </svg>{"\n"}
-        <header />
-        <main>
-          <section id={"hero"} />
-          <section id={"work"}>
-            <div id={"office"} />
-            <aside />
-          </section>
-          <section id={"spread"} />
+      <body className={"library"}>
+        <link rel="stylesheet" href="lit-nav.css" />
+        <link rel="stylesheet" href="menus.css?v=84" />
+        <header className={"siteHead"}>
+          <a className={"brand"} href={"index.html?lang=en#home"}>
+            <img src={"silver.webp"} alt={""} />{"Kunwar Surya"}
+          </a>{"\n"}
+          <nav>
+            <a href={"index.html?lang=en#home"}>{"Home"}</a>
+            <a href={"writings.html"}>{"Writings"}</a>
+            <div className={"group"}>
+              <button type={"button"} aria-expanded={"false"}>{"About"}</button>
+              <div className={"subnav"} hidden={true}>
+                <a href={"index.html?lang=en#author"}>{"About"}</a>
+                <a href={"architect.html"}>{"The Architect"}</a>
+              </div>
+            </div>
+            <div className={"group"}>
+              <button type={"button"} aria-expanded={"false"}>{"Books"}</button>
+              <div className={"subnav"} hidden={true}>
+                <a href={"books.html"}>{"Books"}</a>
+                <a href={"universe.html"}>{"The ZERO Universe"}</a>
+              </div>
+            </div>
+            <div className={"group"}>
+              <button type={"button"} aria-expanded={"false"}>{"Media"}</button>
+              <div className={"subnav"} hidden={true}>
+                <a href={"media.html"}>{"Media & Engagements"}</a>
+                <a href={"media.html#coverage"}>{"Featured coverage"}</a>
+                <a href={"media.html#themes"}>{"Speaking themes"}</a>
+                <a href={"media.html#press"}>{"Press room"}</a>
+              </div>
+            </div>
+            <div className={"group"}>
+              <button type={"button"} aria-expanded={"false"}>{"Connect"}</button>
+              <div className={"subnav"} hidden={true}>
+                <a href={"connect.html?lang=en"}>{"Connect"}</a>
+              </div>
+            </div>
+          </nav>
+          <div className={"row"}>
+            <a className={"hshare"} href={"connect.html?lang=en#share"} aria-label={"Share"}>
+              <svg viewBox={"0 0 24 24"}>
+                <circle cx={"6"} cy={"12"} r={"3"} />
+                <circle cx={"18"} cy={"5"} r={"3"} />
+                <circle cx={"18"} cy={"19"} r={"3"} />
+                <path d={"m8.5 10.5 7-4m-7 7 7 4"} />
+              </svg>
+            </a>
+            <a className={"btn"} href={"index.html?lang=en#book"}>{"Buy ZERO "}</a>
+          </div>
+          <button className={"menu"} aria-label={"Menu"} aria-expanded={"false"}>
+            <svg viewBox={"0 0 24 24"}>
+              <path d={"M1 6h22M1 12h22M1 18h22"} />
+            </svg>
+          </button>
+        </header>
+        <main style={{display: 'block', textAlign: 'center', padding: '16vh 24px'}}>
+          <div style={{maxWidth: 640, margin: '0 auto'}}>
+          <h1>Connect</h1>
+          <p>Some conversations begin with a question. Others begin with a sentence that stayed with you.</p>
+          <p><a href="mailto:connect@kunwarsurya.com">connect@kunwarsurya.com ↗</a></p>
+          <p><a href="https://www.instagram.com/kunwarsuryarana/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></p>
+          <p><a href="https://www.facebook.com/share/1DzpQA5oqT/" target="_blank" rel="noopener noreferrer">Facebook ↗</a></p>
+          </div>
         </main>
-        <footer />{"\n"}
-        <dialog aria-labelledby={"dt"}>
-          <button className={"x"} type={"button"}>{"×"}</button>
-          <h2 id={"dt"} />
-          <div id={"modal"} />
-        </dialog>{"\n"}
-        <script src={"text.js"} />
-        <script src={"common.js"} />
-        <script src={"/site-copy.js"} data-page={"connect"} />
-        <script src={"connect.js?v=84"} />
-        <script src={"/actions.js"} />
+        <footer>{"© 2026 Kunwar Surya"}
+          <a href={"#home"}>{"回到顶部 ↑"}</a>
+        </footer>
+        <script src="layout.js" defer />
+        <script src="menus.js" defer />
+        <script src="/actions.js" />
       </body>
     </html>
   )

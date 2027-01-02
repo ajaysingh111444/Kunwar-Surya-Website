@@ -75,9 +75,6 @@ export default function MediaRuPage() {
               <button type={"button"} aria-expanded={"false"}>{"Связь"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ru"}>{"Связь"}</a>
-                <a href={"connect.html?lang=ru#letter"}>{"Написать письмо"}</a>
-                <a href={"connect.html?lang=ru#professional"}>{"Деловые запросы"}</a>
-                <a href={"connect.html?lang=ru#spread"}>{"Поделиться"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaRuPage() {
                 <p data-ks-copy={"field14"}>{"Проверьте черновик и отправьте его из почты. Файлы автоматически не прикрепляются."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"Обращение"}
-                  <select name={"Обращение"}>
-                    <option>{"Выступление"}</option>
-                    <option>{"Интервью"}</option>
-                    <option>{"Подкаст"}</option>
-                    <option>{"Литературный фестиваль"}</option>
-                    <option>{"Вопрос о книге"}</option>
-                    <option>{"Сотрудничество"}</option>
-                    <option>{"Письмо читателя"}</option>
-                    <option>{"Запросить материалы"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"Для получения биографии, портрета или других материалов укажите место публикации и срок. Каждый запрос рассматривается отдельно."}</p>
-                <label className={"wide"} id={"topic"}>{"Темы выступлений"}
-                  <select name={"Темы выступлений"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"Истории внутри нас"}</option>
-                    <option>{"За пределами видимого"}</option>
-                    <option>{"Долговременные перемены"}</option>
-                    <option>{"Человечность в медицине"}</option>
-                    <option>{"Ответственность созидания"}</option>
-                    <option>{"Индия в 2047 году"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"Имя"}
-                  <input name={"Имя"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"Организация"}
-                  <input name={"Организация"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"Электронная почта"}
-                  <input type={"email"} name={"Электронная почта"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"Дата"}
-                    <input name={"Дата"} type={"date"} />
-                  </label>
-                  <label>{"Формат"}
-                    <select name={"Формат"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"Очно"}</option>
-                      <option>{"Онлайн"}</option>
-                      <option>{"Смешанный"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"Место"}
-                    <input name={"Место"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"Сообщение"}
-                  <textarea rows={"5"} name={"Сообщение"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"Проверить обращение →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"Наверх ↑"}</a>

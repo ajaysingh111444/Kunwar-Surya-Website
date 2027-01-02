@@ -75,9 +75,6 @@ export default function MediaArPage() {
               <button type={"button"} aria-expanded={"false"}>{"تواصل"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ar"}>{"تواصل"}</a>
-                <a href={"connect.html?lang=ar#letter"}>{"اكتب رسالة"}</a>
-                <a href={"connect.html?lang=ar#professional"}>{"استفسارات مهنية"}</a>
-                <a href={"connect.html?lang=ar#spread"}>{"مشاركة"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaArPage() {
                 <p data-ks-copy={"field14"}>{"راجع المسودة وأرسلها من بريدك. لا تُرفق أي ملفات تلقائيًا."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"نوع الطلب"}
-                  <select name={"نوع الطلب"}>
-                    <option>{"محاضرة"}</option>
-                    <option>{"مقابلة إعلامية"}</option>
-                    <option>{"بودكاست"}</option>
-                    <option>{"مهرجان أدبي"}</option>
-                    <option>{"استفسار عن كتاب"}</option>
-                    <option>{"تعاون"}</option>
-                    <option>{"رسالة قارئ"}</option>
-                    <option>{"طلب مواد صحفية"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"لطلب نبذة أو صورة أو مواد أخرى، يرجى تحديد جهة النشر والموعد المطلوب. نراجع كل طلب على حدة."}</p>
-                <label className={"wide"} id={"topic"}>{"مواضيع المحاضرات"}
-                  <select name={"مواضيع المحاضرات"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"حكايات نحملها في داخلنا"}</option>
-                    <option>{"ما وراء المرئي"}</option>
-                    <option>{"تغيير يدوم"}</option>
-                    <option>{"إنسانية الرعاية"}</option>
-                    <option>{"مسؤولية البناء"}</option>
-                    <option>{"الهند عام 2047"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"الاسم"}
-                  <input name={"الاسم"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"المؤسسة"}
-                  <input name={"المؤسسة"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"البريد الإلكتروني"}
-                  <input type={"email"} name={"البريد الإلكتروني"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"التاريخ"}
-                    <input name={"التاريخ"} type={"date"} />
-                  </label>
-                  <label>{"الصيغة"}
-                    <select name={"الصيغة"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"حضوري"}</option>
-                      <option>{"عن بُعد"}</option>
-                      <option>{"مدمج"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"المكان"}
-                    <input name={"المكان"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"الرسالة"}
-                  <textarea rows={"5"} name={"الرسالة"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"مراجعة الطلب →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"العودة إلى الأعلى ↑"}</a>

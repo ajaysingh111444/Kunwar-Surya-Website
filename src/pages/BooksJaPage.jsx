@@ -76,9 +76,6 @@ export default function BooksJaPage() {
               <button type={"button"} aria-expanded={"false"}>{"お問い合わせ"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=ja"}>{"お問い合わせ"}</a>
-                <a href={"connect.html?lang=ja#letter"}>{"手紙を書く"}</a>
-                <a href={"connect.html?lang=ja#professional"}>{"仕事のご依頼"}</a>
-                <a href={"connect.html?lang=ja#spread"}>{"共有"}</a>
               </div>
             </div>
           </nav>
@@ -171,7 +168,7 @@ export default function BooksJaPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>

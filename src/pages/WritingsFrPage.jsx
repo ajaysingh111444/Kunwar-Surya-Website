@@ -76,9 +76,6 @@ export default function WritingsFrPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contact"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=fr"}>{"Contact"}</a>
-                <a href={"connect.html?lang=fr#letter"}>{"Écrire une lettre"}</a>
-                <a href={"connect.html?lang=fr#professional"}>{"Demandes professionnelles"}</a>
-                <a href={"connect.html?lang=fr#spread"}>{"Partager"}</a>
               </div>
             </div>
           </nav>
@@ -214,7 +211,7 @@ export default function WritingsFrPage() {
             </div>
           </div>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"writings"} />
+        
         <footer>
           <a href={"books-fr.html"}>{"Livres ↗"}</a>
           <a href={"universe-fr.html"}>{"L’univers de ZERO ↗"}</a>
@@ -223,7 +220,6 @@ export default function WritingsFrPage() {
         <script src={"common.js"} />
         <script src={"folio-data.js"} />
         <script src={"folio.js"} />
-        <script src={"lit-reader.js"} />
         <script src={"journal.js"} />
         <script src={"/actions.js"} />
       </body>

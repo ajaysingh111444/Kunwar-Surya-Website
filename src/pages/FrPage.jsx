@@ -88,9 +88,6 @@ export default function FrPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contact"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=fr"}>{"Contact"}</a>
-                <a href={"connect.html?lang=fr#letter"}>{"Écrire une lettre"}</a>
-                <a href={"connect.html?lang=fr#professional"}>{"Demandes professionnelles"}</a>
-                <a href={"connect.html?lang=fr#spread"}>{"Partager"}</a>
               </div>
             </div>
           </nav>
@@ -334,7 +331,7 @@ export default function FrPage() {
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"home"} />{"\n"}
+        {"\n"}
         <footer>{"© 2026 Kunwar Surya"}
           <a href={"#home"}>{"Retour en haut ↑"}</a>
         </footer>{"\n"}

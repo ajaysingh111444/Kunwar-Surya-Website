@@ -75,9 +75,6 @@ export default function MediaEsPage() {
               <button type={"button"} aria-expanded={"false"}>{"Contacto"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=es"}>{"Contacto"}</a>
-                <a href={"connect.html?lang=es#letter"}>{"Escribir una carta"}</a>
-                <a href={"connect.html?lang=es#professional"}>{"Consultas profesionales"}</a>
-                <a href={"connect.html?lang=es#spread"}>{"Compartir"}</a>
               </div>
             </div>
           </nav>
@@ -222,67 +219,11 @@ export default function MediaEsPage() {
                 <p data-ks-copy={"field14"}>{"Revisa el borrador y envíalo desde tu correo. No se adjuntan archivos automáticamente."}</p>
                 <a className={"line"} dir={"ltr"} href={"mailto:connect@kunwarsurya.com"}>{"connect@kunwarsurya.com ↗"}</a>
               </div>{"\n "}
-              <form>
-                <label className={"wide"}>{"Consulta"}
-                  <select name={"Consulta"}>
-                    <option>{"Conferencia"}</option>
-                    <option>{"Entrevista"}</option>
-                    <option>{"Pódcast"}</option>
-                    <option>{"Festival literario"}</option>
-                    <option>{"Libros"}</option>
-                    <option>{"Colaboración"}</option>
-                    <option>{"Carta de lector"}</option>
-                    <option>{"Solicitar material de prensa"}</option>
-                  </select>
-                </label>{"\n "}
-                <p className={"wide"} id={"hint"} hidden={true}>{"Para solicitar una biografía, un retrato u otro material, indica dónde se publicará y para cuándo lo necesitas. Revisamos cada solicitud por separado."}</p>
-                <label className={"wide"} id={"topic"}>{"Temas de conferencias"}
-                  <select name={"Temas de conferencias"}>
-                    <option value={""}>{"–"}</option>
-                    <option>{"Las historias que llevamos dentro"}</option>
-                    <option>{"Más allá de lo visible"}</option>
-                    <option>{"Cambios duraderos"}</option>
-                    <option>{"Una atención más humana"}</option>
-                    <option>{"La responsabilidad de construir"}</option>
-                    <option>{"La India en 2047"}</option>
-                  </select>
-                </label>{"\n "}
-                <label>{"Nombre"}
-                  <input name={"Nombre"} autoComplete={"name"} required={true} maxLength={"90"} />
-                </label>
-                <label>{"Organización"}
-                  <input name={"Organización"} autoComplete={"organization"} maxLength={"140"} />
-                </label>
-                <label className={"wide"}>{"Correo electrónico"}
-                  <input type={"email"} name={"Correo electrónico"} autoComplete={"email"} required={true} />
-                </label>{"\n "}
-                <div id={"event"} className={"wide"}>
-                  <label>{"Fecha"}
-                    <input name={"Fecha"} type={"date"} />
-                  </label>
-                  <label>{"Modalidad"}
-                    <select name={"Modalidad"}>
-                      <option value={""}>{"–"}</option>
-                      <option>{"Presencial"}</option>
-                      <option>{"En línea"}</option>
-                      <option>{"Híbrida"}</option>
-                    </select>
-                  </label>
-                  <label className={"wide"}>{"Lugar"}
-                    <input name={"Lugar"} />
-                  </label>
-                </div>{"\n "}
-                <label className={"wide"}>{"Mensaje"}
-                  <textarea rows={"5"} name={"Mensaje"} maxLength={"1200"} required={true} />
-                </label>
-                <div className={"wide"}>
-                  <button className={"btn"}>{"Revisar consulta →"}</button>
-                </div>
-              </form>
+              
             </div>
           </section>
         </main>
-        <script defer={true} src={"/site-copy.js"} data-page={"media"} />{"\n "}
+        {"\n "}
         <footer className={"bar"}>
           <span>{"© Kunwar Surya"}</span>
           <a href={"#"}>{"Volver arriba ↑"}</a>

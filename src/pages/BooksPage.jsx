@@ -76,9 +76,6 @@ export default function BooksPage() {
               <button type={"button"} aria-expanded={"false"}>{"Connect"}</button>
               <div className={"subnav"} hidden={true}>
                 <a href={"connect.html?lang=en"}>{"Connect"}</a>
-                <a href={"connect.html?lang=en#letter"}>{"Write a letter"}</a>
-                <a href={"connect.html?lang=en#professional"}>{"Professional enquiries"}</a>
-                <a href={"connect.html?lang=en#spread"}>{"Share"}</a>
               </div>
             </div>
           </nav>
@@ -172,7 +169,7 @@ export default function BooksPage() {
               </details>
             </div>
           </main>
-          <script defer={true} src={"/site-copy.js"} data-page={"books"} />
+          
         </section>{"\n"}
         <aside id={"lines"}>
           <section>
